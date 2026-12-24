@@ -1,0 +1,159 @@
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f6fa;
+}
+
+.sidebar {
+    flex: 0 0 230px;
+    background: white;
+    border-right: 1px solid #e2e5ed;
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    color: #3478f6;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar p {
+    padding: 15px;
+    color: #747b91;
+    border-radius: 6px;
+}
+
+.sidebar .active {
+    background: #eef3ff;
+    color: #3478f6;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+}
+
+.content h1 {
+    font-size: 24px;
+    margin: 0 0 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2e5ed;
+    border-radius: 8px;
+    padding: 25px 12px;
+    text-align: center;
+    box-shadow: 0 2px 6px #00000008;
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #e0eaff;
+    color: #3478f6;
+    display: grid;
+    place-items: center;
+    font-size: 32px;
+    margin: 0 auto 20px;
+    object-fit: cover;
+}
+
+.card p {
+    color: #747b91;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 15px;
+    border: 1px solid #3478f6;
+    border-radius: 5px;
+    background: white;
+    color: #3478f6;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #3478f6;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    color: #747b91;
+    padding: 30px 0;
+}
+
+@media (max-width: 1000px) {
+    .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .dashboard { display: block; }
+    .cards { grid-template-columns: 1fr; }
+}
+.profile-panel {
+  background: white;
+  border: 1px solid #e1e5ed;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 25px;
+}
+.profile-panel form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.profile-panel input {
+  padding: 12px;
+  border: 1px solid #ccd4e0;
+  border-radius: 6px;
+  font-size: 15px;
+}
+.profile-panel button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.sidebar a {
+  display: block;
+  color: #53627a;
+  padding: 14px 16px;
+  margin: 8px 0;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.sidebar a:hover, .sidebar a.active {
+  background: #eaf0ff;
+  color: #3172ff;
+}
+.content > button + button {
+  margin-left: 10px;
+}
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px #243b5520;
+}
+.avatar {
+  position: relative;
+  overflow: hidden;
+}
+.avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #eaf0ff;
+  object-fit: cover;
+}
